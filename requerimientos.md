@@ -8,3 +8,4 @@
 | RQ05 | Clic en rueda del ratón sobre un número descubierto despeja las adyacentes no marcadas si la cantidad de banderas coincide con el número (incluso si la bandera está mal puesta). | Diego Zamudio | diegom-zamudioq@unilibre.edu.co |
 | RQ06 | Victoria: Revelar todas las casillas seguras. Derrota: Revelar una mina. Incluye temporizador y contador de minas restantes. | Diego Zamudio | diegom-zamudioq@unilibre.edu.co |
 | RQ07 | Guarda el historial de partidas (jugador, tiempo, dificultad, fecha) y muestra la tabla de mejores puntajes. | Diego Zamudio | diegom-zamudioq@unilibre.edu.co |
+| RQ08| El sistema debe permitir el registro e identificación del usuario para asociar su perfil a los resultados de la partida en el historial. | Diego Zamudio | diegom-zamudioq@unilibre.edu.co |
