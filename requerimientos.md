@@ -7,4 +7,4 @@
 | RQ04 | Clic derecho coloca/quita una bandera. Bloquea el clic izquierdo sobre la casilla marcada. | Diego Zamudio | diegom-zamudioq@unilibre.edu.co |
 | RQ05 | Clic en rueda del ratón sobre un número descubierto despeja las adyacentes no marcadas si la cantidad de banderas coincide con el número (incluso si la bandera está mal puesta). | Diego Zamudio | diegom-zamudioq@unilibre.edu.co |
 | RQ06 | Victoria: Revelar todas las casillas seguras. Derrota: Revelar una mina. Incluye temporizador y contador de minas restantes. | Diego Zamudio | diegom-zamudioq@unilibre.edu.co |
-| RQ06 | Guarda el historial de partidas (jugador, tiempo, dificultad, fecha) y muestra la tabla de mejores puntajes. | Diego Zamudio | diegom-zamudioq@unilibre.edu.co |
+| RQ07 | Guarda el historial de partidas (jugador, tiempo, dificultad, fecha) y muestra la tabla de mejores puntajes. | Diego Zamudio | diegom-zamudioq@unilibre.edu.co |
