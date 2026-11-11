@@ -1,1 +1,1 @@
-<img width="2761" height="1302" alt="Buscaminas" src="https://github.com/user-attachments/assets/e02b3613-7c6d-43cf-ba7c-6cf20597302d" />
+<img width="2194" height="1302" alt="Buscaminas(1)" src="https://github.com/user-attachments/assets/556970bb-fca6-4cb5-8f69-e4bc9432c28e" />
